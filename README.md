@@ -11,9 +11,9 @@ An AI-powered steel surface defect classification system using Deep Learning and
 
 The **Steel Defect Detection System** is a deep learning-based application designed to identify and classify defects on steel surfaces from uploaded images.
 
-The system uses computer vision and deep learning techniques to automatically recognize different types of steel surface defects. It provides prediction results, confidence scores, class probability distributions and prediction history through a web-based interface.
+The system uses computer vision and deep learning techniques to automatically recognize different types of steel surface defects. It provides prediction results, confidence scores, class probability distributions, and prediction history through a web-based interface.
 
-Three deep learning approaches — CNN, ResNet50 and Vision Transformer (ViT) — were implemented and evaluated. ResNet50 was selected as the final model for the application based on the model comparison results.
+Three deep learning approaches — CNN, ResNet50, and Vision Transformer (ViT) — were implemented and evaluated. ResNet50 was selected as the final model for the application based on the model comparison results.
 
 ## Key Features
 
@@ -59,15 +59,16 @@ The system identifies the following six types of steel surface defects:
 
 Three deep learning architectures were implemented and evaluated:
 
-1. **CNN (Convolutional Neural Network)** – A custom CNN architecture developed for steel surface defect classification.
-2. **ResNet50** – A pretrained residual network using transfer learning for feature extraction and classification.
-3. **Vision Transformer (ViT)** – A transformer-based architecture that processes image patches to learn visual features.
+1. **CNN (Convolutional Neural Network):** A custom CNN architecture developed for steel surface defect classification.
+2. **ResNet50:** A pretrained residual network using transfer learning for feature extraction and classification.
+3. **Vision Transformer (ViT):** A transformer-based architecture that processes image patches to learn visual features.
 
-### Model Selection
+### Model Evaluation
 
 The models were evaluated using classification metrics and confusion matrices.
 
-The evaluation included:
+Evaluation metrics:
+
 - Accuracy
 - Precision
 - Recall
@@ -104,7 +105,7 @@ ResNet50 was selected for the application based on the comparison results obtain
 
 The application follows a frontend-backend architecture.
 
-**Workflow:**
+### Workflow
 
 1. User uploads a steel surface image through the Streamlit interface.
 2. The frontend sends the image to the FastAPI backend.
@@ -133,11 +134,10 @@ Steel_Defect_Detection_System/
 │   └── resnet50_defect_model.keras
 │
 ├── notebooks/
-│   ├── 01_Dataset_Preparation.ipynb
-│   ├── 02_CNN_Implementation.ipynb
-│   ├── 03_ResNet50_Implementation.ipynb
-│   ├── 04_ViT_Implementation.ipynb
-│   └── 05_Model_Comparison.ipynb
+│   ├── Model_Comparison.ipynb
+│   ├── ResNet_implementation.ipynb
+│   ├── VIT_implementation.ipynb
+│   └── _Dataset_Preparation and CNN_Implementation.ipynb
 │
 ├── documentation/
 │   ├── architecture_diagram/
@@ -149,6 +149,10 @@ Steel_Defect_Detection_System/
 ├── uploads/
 │   └── .gitkeep
 │
+├── tests/
+│   ├── test_api.py
+│   └── test_model.py
+│
 ├── .gitignore
 ├── README.md
 ├── requirements.txt
@@ -159,7 +163,8 @@ Steel_Defect_Detection_System/
 
 This project uses the **NEU Surface Defect Database (NEU-DET)**.
 
-Dataset information:
+### Dataset Information
+
 - 6 defect categories.
 - 1,440 original training images.
 - 360 official validation images.
@@ -168,7 +173,7 @@ Dataset information:
 
 The dataset was cleaned and preprocessed before model training.
 
-The dataset is not included in this repository. Obtain it separately and follow its applicable usage and licensing terms.
+**Note:** The dataset is not included in this repository. Obtain it separately and follow its applicable usage and licensing terms.
 
 ## Installation and Execution
 
@@ -179,25 +184,25 @@ The dataset is not included in this repository. Obtain it separately and follow 
 - Visual Studio Code
 - Jupyter Notebook (for model development)
 
-### 1. Clone the repository
+### 1. Clone the Repository
 
 ```bash
 git clone https://github.com/magesh1004/Steel-Defect-Detection-System.git
 ```
 
-### 2. Navigate to the project directory
+### 2. Navigate to the Project Directory
 
 ```bash
 cd Steel-Defect-Detection-System
 ```
 
-### 3. Create a virtual environment
+### 3. Create a Virtual Environment
 
 ```bash
 py -3.10 -m venv .venv
 ```
 
-### 4. Activate the virtual environment
+### 4. Activate the Virtual Environment
 
 **Windows PowerShell:**
 
@@ -205,14 +210,14 @@ py -3.10 -m venv .venv
 .\.venv\Scripts\Activate.ps1
 ```
 
-### 5. Install dependencies
+### 5. Install Dependencies
 
 ```bash
 python -m pip install --upgrade pip
 python -m pip install -r requirements.txt
 ```
 
-### 6. Run the application
+### 6. Run the Application
 
 On Windows, execute:
 
@@ -234,7 +239,7 @@ python -m uvicorn backend.main:app --reload
 python -m streamlit run frontend/app.py
 ```
 
-### 7. Access the application
+### 7. Access the Application
 
 | Service | URL |
 |---|---|
@@ -272,5 +277,4 @@ B.Tech Information Technology
 
 ---
 
-If you find this project interesting, feel free to explore the repository and connect with me on LinkedIn.#   S t e e l - D e f e c t - D e t e c t i o n - S y s t e m  
- 
+If you find this project interesting, feel free to explore the repository and connect with me on LinkedIn.
