@@ -1,0 +1,272 @@
+
+/* =========================================
+   STEEL DEFECT AI - MAIN THEME
+========================================= */
+
+.stApp {
+    background-color: #f4f7fb;
+    color: #172033;
+    font-family: "Segoe UI", Arial, sans-serif;
+}
+
+/* Main content layout */
+
+.block-container {
+    max-width: 1450px;
+    padding-top: 2rem;
+    padding-bottom: 3rem;
+}
+
+/* =========================================
+   HEADINGS
+========================================= */
+
+h1 {
+    color: #14213d !important;
+    font-size: 2.2rem !important;
+    font-weight: 750 !important;
+}
+
+h2 {
+    color: #1e293b !important;
+    font-size: 1.6rem !important;
+    font-weight: 700 !important;
+}
+
+h3 {
+    color: #334155 !important;
+    font-weight: 650 !important;
+}
+
+p {
+    color: #475569;
+    line-height: 1.6;
+}
+
+/* =========================================
+   SIDEBAR
+========================================= */
+
+section[data-testid="stSidebar"] {
+    background-color: #111c32;
+    border-right: 1px solid #24344f;
+}
+
+section[data-testid="stSidebar"] * {
+    color: #f1f5f9 !important;
+}
+
+section[data-testid="stSidebar"] h1 {
+    color: #ffffff !important;
+    font-size: 1.55rem !important;
+}
+
+section[data-testid="stSidebar"] p {
+    color: #bdc9dc !important;
+}
+
+/* Sidebar navigation */
+
+section[data-testid="stSidebar"] div[role="radiogroup"] label {
+    background-color: transparent;
+    border-radius: 9px;
+    padding: 10px 12px;
+    transition: background-color 0.2s ease;
+}
+
+section[data-testid="stSidebar"] div[role="radiogroup"] label:hover {
+    background-color: #263754;
+}
+
+/* Sidebar divider */
+
+section[data-testid="stSidebar"] hr {
+    border-color: #34445e;
+}
+
+/* =========================================
+   METRIC CARDS
+========================================= */
+
+div[data-testid="stMetric"] {
+    background-color: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 14px;
+    padding: 20px;
+    box-shadow: 0 3px 12px rgba(15, 23, 42, 0.04);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+div[data-testid="stMetric"]:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 7px 18px rgba(15, 23, 42, 0.08);
+}
+
+div[data-testid="stMetricLabel"] {
+    color: #64748b !important;
+    font-size: 0.9rem !important;
+    font-weight: 600;
+}
+
+div[data-testid="stMetricValue"] {
+    color: #1d4ed8 !important;
+    font-weight: 750;
+}
+
+/* =========================================
+   BUTTONS
+========================================= */
+
+.stButton > button {
+    background-color: #2563eb;
+    color: #ffffff !important;
+    border: 1px solid #2563eb;
+    border-radius: 9px;
+    padding: 0.65rem 1.2rem;
+    font-weight: 650;
+    transition: all 0.2s ease;
+}
+
+.stButton > button:hover {
+    background-color: #1d4ed8;
+    border-color: #1d4ed8;
+    color: #ffffff !important;
+    box-shadow: 0 4px 12px rgba(37, 99, 235, 0.2);
+}
+
+.stButton > button:focus {
+    outline: 2px solid #93c5fd;
+    outline-offset: 2px;
+}
+
+/* =========================================
+   FILE UPLOADER
+========================================= */
+
+div[data-testid="stFileUploader"] {
+    background-color: #ffffff;
+    border: 2px dashed #93b4e8;
+    border-radius: 14px;
+    padding: 16px;
+}
+
+div[data-testid="stFileUploader"] section {
+    background-color: #f8fbff;
+    border-radius: 10px;
+}
+
+div[data-testid="stFileUploader"] button {
+    border-radius: 7px;
+}
+
+/* =========================================
+   DATA TABLES
+========================================= */
+
+div[data-testid="stDataFrame"] {
+    background-color: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+/* =========================================
+   SELECT BOX AND INPUTS
+========================================= */
+
+.stSelectbox > div > div,
+.stNumberInput > div > div,
+.stTextInput > div > div {
+    border-radius: 9px;
+}
+
+/* =========================================
+   ALERTS AND NOTIFICATIONS
+========================================= */
+
+div[data-testid="stAlert"] {
+    border-radius: 10px;
+}
+
+/* =========================================
+   IMAGE DISPLAY
+========================================= */
+
+div[data-testid="stImage"] {
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+/* =========================================
+   PROGRESS AND CHART CONTAINERS
+========================================= */
+
+div[data-testid="stProgress"] > div {
+    border-radius: 10px;
+}
+
+/* =========================================
+   SECTION SEPARATORS
+========================================= */
+
+hr {
+    border-color: #dbe3ee;
+    margin-top: 1.5rem;
+    margin-bottom: 1.5rem;
+}
+
+/* =========================================
+   FOOTER
+========================================= */
+
+footer {
+    visibility: hidden;
+}
+
+/* =========================================
+   RESPONSIVE LAYOUT
+========================================= */
+
+@media (max-width: 768px) {
+
+    h1 {
+        font-size: 1.65rem !important;
+    }
+
+    h2 {
+        font-size: 1.3rem !important;
+    }
+
+    .block-container {
+        padding-left: 1rem;
+        padding-right: 1rem;
+    }
+
+}
+/* Main button styling */
+.stButton > button {
+    background-color: #1e40af !important;
+    color: #ffffff !important;
+    border: 1px solid #1e40af !important;
+    border-radius: 8px !important;
+    font-weight: 600 !important;
+    transition: all 0.2s ease-in-out;
+}
+
+/* Ensure button text is white */
+.stButton > button p {
+    color: #ffffff !important;
+}
+
+/* Button hover effect */
+.stButton > button:hover {
+    background-color: #1e3a8a !important;
+    color: #ffffff !important;
+    border-color: #1e3a8a !important;
+}
+
+/* Keyboard focus */
+.stButton > button:focus {
+    color: #ffffff !important;
+    border-color: #2563eb !important;
+}
